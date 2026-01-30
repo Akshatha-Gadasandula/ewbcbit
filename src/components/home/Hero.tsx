@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import heroImage from "@/assets/hero-ewb.jpg";
-import JoinDialog from "@/components/JoinDialog";
+
 
 const Hero = () => {
   const scrollToContent = () => {
@@ -72,11 +72,14 @@ const Hero = () => {
               View Our Projects
               <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
             </Link>
-            <JoinDialog>
-              <button className="btn-hero-outline inline-flex items-center justify-center">
-                Join EWB CBIT
-              </button>
-            </JoinDialog>
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSd1QqUBGjjj00hNkm2vrL7ixq4aRhRzeOb_MzWX0bouS7wvLw/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-hero-outline inline-flex items-center justify-center"
+            >
+              Join EWB CBIT
+            </a>
           </motion.div>
         </div>
       </div>

@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import JoinDialog from "@/components/JoinDialog";
+
 
 // EmailJS Configuration
 const EMAILJS_SERVICE_ID = "service_bwq28r3";
@@ -280,14 +280,18 @@ const Contact = () => {
                 <p className="text-primary-foreground/80 text-sm mb-4">
                   Join our chapter and be part of engineering change that matters.
                 </p>
-                <JoinDialog>
+              <a
+                  href="https://docs.google.com/forms/d/e/1FAIpQLSd1QqUBGjjj00hNkm2vrL7ixq4aRhRzeOb_MzWX0bouS7wvLw/viewform"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <Button
                     variant="secondary"
                     className="bg-primary-foreground text-primary hover:bg-primary-foreground/90"
                   >
                     Apply to Join
                   </Button>
-                </JoinDialog>
+                </a>
               </motion.div>
             </motion.div>
           </div>
