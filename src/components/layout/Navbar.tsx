@@ -4,7 +4,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import ewbLogo from "@/assets/ewb-logo.png";
-import JoinDialog from "@/components/JoinDialog";
+
+const JOIN_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSd1QqUBGjjj00hNkm2vrL7ixq4aRhRzeOb_MzWX0bouS7wvLw/viewform";
 
 const navLinks = [
   { name: "Home", path: "/" },
@@ -67,11 +68,14 @@ const Navbar = () => {
                 )}
               </Link>
             ))}
-            <JoinDialog>
-              <button className="px-4 py-2 rounded-lg font-medium text-sm bg-primary text-white hover:bg-primary/90 transition-colors">
-                Join Us
-              </button>
-            </JoinDialog>
+            <a
+              href={JOIN_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-4 py-2 rounded-lg font-medium text-sm bg-primary text-white hover:bg-primary/90 transition-colors"
+            >
+              Join Us
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
@@ -121,11 +125,14 @@ const Navbar = () => {
                   transition={{ delay: navLinks.length * 0.05 }}
                   className="pt-4"
                 >
-                  <JoinDialog>
-                    <button className="block w-full py-3 px-4 bg-primary text-white rounded-lg font-medium text-center">
-                      Join Us
-                    </button>
-                  </JoinDialog>
+                  <a
+                    href={JOIN_FORM_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block w-full py-3 px-4 bg-primary text-white rounded-lg font-medium text-center"
+                  >
+                    Join Us
+                  </a>
                 </motion.div>
               </div>
             </motion.div>
