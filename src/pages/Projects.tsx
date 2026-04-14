@@ -8,6 +8,7 @@ import educationDayImg from "@/assets/projects/education-day.png";
 import bookDonationImg from "@/assets/projects/book-donation.png";
 import vaidehiAshramImg from "@/assets/projects/vaidehi-ashram.png";
 import cancerAwarenessImg from "@/assets/projects/cancer-awareness.png";
+import tradeTheDeckImg from "@/assets/projects/trade-the-deck.jpg";
 
 interface Project {
   id: number;
@@ -19,6 +20,14 @@ interface Project {
 }
 
 const projects: Project[] = [
+  {
+    id: 6,
+    title: "Trade the Deck – Shruthi 2026",
+    description: "EWB-CBIT conducted Trade the Deck as part of CBIT's annual cultural fest Shruthi. The simulation-based trading competition enhanced strategic thinking, financial awareness, and decision-making skills. With 140+ participants, all registration proceeds will support upcoming EWB-CBIT community development projects.",
+    image: tradeTheDeckImg,
+    date: "19th February 2026",
+    location: "Bio-Tech Lane, CBIT",
+  },
   {
     id: 1,
     title: "AI and Academics Workshop",
